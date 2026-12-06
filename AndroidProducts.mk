@@ -5,9 +5,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_a32.mk
+    $(LOCAL_DIR)/a32.mk
 
 COMMON_LUNCH_CHOICES := \
-    lineage_a32-user \
-    lineage_a32-userdebug \
-    lineage_a32-eng
+    a32-user \
+    a32-userdebug \
+    a32-eng
