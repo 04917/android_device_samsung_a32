@@ -14,7 +14,7 @@ $(call inherit-product, device/samsung/a32/device.mk)
 # Inherit some common LineageOS stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_a32
+PRODUCT_NAME := custom_a32
 PRODUCT_DEVICE := a32
 PRODUCT_MANUFACTURER := samsung
 PRODUCT_BRAND := samsung
