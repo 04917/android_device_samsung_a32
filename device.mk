@@ -14,8 +14,7 @@ DEVICE_PATH := device/samsung/a32
 
 # Configs
 PRODUCT_COPY_FILES += \
-    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/audio,$(TARGET_COPY_OUT_VENDOR)/etc) \
-    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/nfc,$(TARGET_COPY_OUT_VENDOR)/etc)    
+    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/nfc,$(TARGET_COPY_OUT_VENDOR)/etc)
 
 # NFC
 PRODUCT_PACKAGES += \
@@ -30,10 +29,6 @@ PRODUCT_PACKAGES += \
     SettingsProviderOverlayA32 \
     SystemUIOverlayA32 \
     WifiOverlayA32
-
-# Power
-TARGET_TAP_TO_WAKE_NODE := /sys/touchpanel/double_tap
-$(call soong_config_set,mediatek_power,double_tap_to_wake_node,$(TARGET_TAP_TO_WAKE_NODE))
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += $(DEVICE_PATH)
