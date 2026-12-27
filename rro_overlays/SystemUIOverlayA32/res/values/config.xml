@@ -10,5 +10,17 @@ Licensed SPDX-License-Identifier: Apache-2.0
 
     <!-- Whether to enable framework dimming for UDFPS -->
     <bool name="config_udfpsFrameworkDimming">true</bool>
+
+    <!-- Brightness-to-alpha lookup table (LUT) for UDFPS framework dimming (255-scale, HBM 331 = 530 nits). -->
+    <string-array name="config_udfpsDimmingBrightnessAlphaArray" translatable="false">
+        <item>0,235</item>
+        <item>10,217</item>
+        <item>30,188</item>
+        <item>60,157</item>
+        <item>100,123</item>
+        <item>150,87</item>
+        <item>200,55</item>
+        <item>255,26</item>
+    </string-array>
     
 </resources>
