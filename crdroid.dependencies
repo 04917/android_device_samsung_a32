@@ -1,0 +1,14 @@
+[
+  {
+    "repository": "04917/android_device_samsung_mt6768-common",
+    "target_path": "device/samsung/mt6768-common",
+    "branch": "cr17.2-ex",
+    "remote": "github"
+  },
+  {
+    "repository": "04917/android_vendor_samsung_a32",
+    "target_path": "vendor/samsung/a32",
+    "branch": "cr17.2-ex",
+    "remote": "github"
+  }
+]
